@@ -1,6 +1,6 @@
 lucide.createIcons();
 
-const API_URL = "http://127.0.0.1:8000/chat";
+const API_URL = "https://campuscare-helpdesk.onrender.com/chat";
 
 const messagesBox = document.getElementById("messages");
 const msgInput = document.getElementById("msgInput");

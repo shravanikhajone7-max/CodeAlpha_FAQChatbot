@@ -1,5 +1,4 @@
-🔗 **Live Demo (Website):** https://campuscare-ai-kzt0.onrender.com/  
-⚙️ **Backend API:** https://campuscare-helpdesk.onrender.com/
+🔗 **Live Demo:** https://campuscare-ai-kzt0.onrender.com/
 # CampusCare – AI College Helpdesk Chatbot
 
 **CodeAlpha AI Internship – Task 2 (Chatbot for FAQs)**

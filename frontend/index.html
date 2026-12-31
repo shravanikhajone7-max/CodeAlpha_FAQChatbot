@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CampusCare - College Helpdesk</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="layout">
+    <!-- Left dark icon sidebar -->
+    <aside class="sidebar">
+      <button class="nav-btn" title="Menu">
+        <i data-lucide="menu"></i>
+      </button>
+
+      <nav class="nav-links">
+        <button class="nav-btn active" data-topic="Admissions" title="Home">
+          <i data-lucide="home"></i>
+        </button>
+        <button class="nav-btn" data-topic="Fees & Scholarships" title="Fees">
+          <i data-lucide="wallet"></i>
+        </button>
+        <button class="nav-btn" data-topic="Academics" title="Academics">
+          <i data-lucide="file-text"></i>
+        </button>
+        <button class="nav-btn" data-topic="Placements & Internships" title="Placements">
+          <i data-lucide="bar-chart-3"></i>
+        </button>
+        <button class="nav-btn" data-topic="Examinations" title="Exams">
+          <i data-lucide="calendar"></i>
+        </button>
+        <button class="nav-btn" data-topic="Student Support" title="Support">
+          <i data-lucide="settings"></i>
+        </button>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <button class="nav-btn" title="Alerts">
+          <i data-lucide="bell"></i>
+        </button>
+        <div class="profile-dot">
+          S
+          <span class="online-dot"></span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main section -->
+    <div class="main-section">
+      <header class="topbar">
+        <div class="logo-wrap">
+          <div class="logo-box">CC</div>
+          <div>
+            <h1>CampusCare</h1>
+            <p>AI College Helpdesk Chatbot</p>
+          </div>
+        </div>
+        <span class="status-badge">
+          <span class="pulse"></span> AI Assistant Online
+        </span>
+      </header>
+
+      <div class="workspace">
+        <!-- Left light cards area -->
+        <section class="cards-area">
+          <div class="intro">
+            <h2>Welcome, Student! 👋</h2>
+            <p>Your Intelligent AI Campus Companion • Explore common topics or chat below</p>
+          </div>
+
+          <div class="cards-grid">
+            <div class="topic-card" data-q="How can I apply for admission?">
+              <div class="card-head">
+                <div class="icon-box"><i data-lucide="book-open"></i></div>
+                <span class="tag">CAP Round 2026-27</span>
+              </div>
+              <h3>Admissions Guide</h3>
+              <p>Process, eligibility, cut-offs, and online registration</p>
+            </div>
+
+            <div class="topic-card" data-q="How can I pay my college fees?">
+              <div class="card-head">
+                <div class="icon-box"><i data-lucide="wallet"></i></div>
+                <span class="tag">Payment Portal</span>
+              </div>
+              <h3>Fee & Scholarships</h3>
+              <p>Tuition fees, payment modes, and financial aid schemes</p>
+            </div>
+
+            <div class="topic-card" data-q="How is the placement record of the college?">
+              <div class="card-head">
+                <div class="icon-box"><i data-lucide="bar-chart-3"></i></div>
+                <span class="tag">92.4% Placed</span>
+              </div>
+              <h3>Placement Stats</h3>
+              <p>Top recruiters, salary packages, and internship NOCs</p>
+            </div>
+
+            <div class="topic-card" data-q="How is the exam pattern structured?">
+              <div class="card-head">
+                <div class="icon-box"><i data-lucide="calendar-days"></i></div>
+                <span class="tag">Winter 2026</span>
+              </div>
+              <h3>Exams & Calendar</h3>
+              <p>Schedules, hall tickets, backlog rules, and revaluation</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Right dark chat panel -->
+        <aside class="chat-box">
+          <div class="chat-head">
+            <div class="bot-info">
+              <div class="bot-pic">
+                <i data-lucide="bot"></i>
+                <span class="online-dot"></span>
+              </div>
+              <div>
+                <h3>CampusCare AI Chatbot</h3>
+                <p>Online • AI College Assistant</p>
+              </div>
+            </div>
+            <button id="clearBtn" class="btn-clear">
+              <i data-lucide="trash-2"></i> Clear Chat
+            </button>
+          </div>
+
+          <div class="messages" id="messages">
+            <div class="msg user">
+              <div class="bubble">How can I apply for admission?</div>
+              <small class="time">12:34 PM</small>
+            </div>
+
+            <div class="msg bot">
+              <div class="bubble">
+                You can apply online through the official College Admission Portal. Fill out the registration form, upload 10th/12th marksheets, entrance scorecard, and participate in CAP counseling rounds.
+                <div class="match-tag">96% Confidence • Admissions</div>
+              </div>
+              <small class="time">12:35 PM</small>
+              <div class="quick-chips">
+                <button class="chip" data-q="What documents are required for admission?">📄 Required Documents</button>
+                <button class="chip" data-q="How can I pay my college fees?">💰 Admission Fees</button>
+                <button class="chip" data-q="Which entrance exams are accepted?">📅 Entrance Exams</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="chat-input-wrap">
+            <div class="input-row">
+              <button id="micBtn" class="mini-btn" title="Voice input">
+                <i data-lucide="mic"></i>
+              </button>
+              <button class="mini-btn" title="Attach">
+                <i data-lucide="paperclip"></i>
+              </button>
+              <input type="text" id="msgInput" placeholder="Ask about admissions, fees, exams..." autocomplete="off">
+              <button id="sendBtn" class="btn-send" title="Send">
+                <i data-lucide="send"></i>
+              </button>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

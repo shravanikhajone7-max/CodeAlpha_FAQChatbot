@@ -1,0 +1,702 @@
+[
+  {
+    "id": 1,
+    "category": "Admissions",
+    "question": "How can I apply for admission to an engineering college?",
+    "variations": ["What is the engineering admission process?", "How do I get admission to an engineering course?", "Where can I apply for college admission?", "How can I register for engineering admission?", "What are the steps to take admission in college?"],
+    "answer": "To apply for engineering admission, first check the admission notification and eligibility requirements of the college or admission authority. Complete the online application form with accurate personal and academic details. Upload the required documents, pay the application fee if applicable, and submit the form. Follow the counselling or selection process and check the official admission portal regularly for updates."
+  },
+  {
+    "id": 2,
+    "category": "Admissions",
+    "question": "What are the eligibility criteria for engineering admission?",
+    "variations": ["Who can apply for engineering?", "What qualifications are required for BTech admission?", "What marks are needed for engineering admission?", "Can I take engineering after 12th science?", "What is the minimum eligibility for engineering?"],
+    "answer": "Engineering admission generally requires students to have completed the qualifying higher secondary education with the subjects and minimum marks prescribed by the relevant admission authority. Entrance examination requirements may also apply. Eligibility can differ according to the course, institution, category, and admission route. Always check the latest official admission brochure before applying."
+  },
+  {
+    "id": 3,
+    "category": "Admissions",
+    "question": "Which documents are required for college admission?",
+    "variations": ["What documents should I submit during admission?", "Which certificates are needed for admission?", "What paperwork is required to join college?", "Do I need my 10th and 12th marksheets?", "What should I keep ready for admission verification?"],
+    "answer": "Commonly required admission documents include 10th and 12th marksheets, school leaving or transfer certificate, entrance examination scorecard if applicable, identity proof, photographs, and other certificates required by the institution. Category, domicile, income, and eligibility documents may also be needed for particular admission routes. Check the official admission checklist because requirements can vary."
+  },
+  {
+    "id": 4,
+    "category": "Admissions",
+    "question": "How can I check my admission application status?",
+    "variations": ["How do I track my admission form?", "Has my college admission been confirmed?", "Where can I see my admission status?", "How do I know if my application is accepted?", "How can I check my admission progress?"],
+    "answer": "Visit the official admission portal and log in using your registered credentials or application number. Open the application status section to check whether your application is submitted, under review, provisionally selected, or confirmed. Also check your registered email and phone for notifications. If the status is unclear, contact the admission office."
+  },
+  {
+    "id": 5,
+    "category": "Admissions",
+    "question": "How should I choose an engineering branch?",
+    "variations": ["Which engineering branch should I select?", "How do I decide my engineering stream?", "What should I consider before choosing a branch?", "Which branch is suitable for my interests?", "How can I select the right engineering course?"],
+    "answer": "Choose an engineering branch by considering your interests, strengths, career goals, and willingness to learn the subjects involved. Explore the syllabus, practical work, possible career paths, and higher-study opportunities for each branch. You can also speak with teachers, seniors, and professionals. Avoid choosing a branch only because it is popular; select one that matches your long-term interests."
+  },
+  {
+    "id": 6,
+    "category": "Admissions",
+    "question": "What is the college counselling process?",
+    "variations": ["How does admission counselling work?", "What happens during counselling?", "How are engineering seats allotted?", "What are the steps in the counselling round?", "How can I participate in admission counselling?"],
+    "answer": "Counselling is a process used by an admission authority to guide candidates through course and college selection and seat allotment. Students generally register, verify documents, enter their preferences, and participate in the applicable rounds. Seats are allotted according to the official rules, merit, preferences, and availability. Follow the counselling schedule and instructions carefully."
+  },
+  {
+    "id": 7,
+    "category": "Admissions",
+    "question": "Can I change my engineering branch after admission?",
+    "variations": ["Is branch change possible in college?", "How do I apply for a branch change?", "Can I switch from one engineering department to another?", "What is the process for changing my branch?", "Can I change my course after first year?"],
+    "answer": "Branch changes may be permitted by some institutions under specific academic and administrative rules. The decision may depend on available seats, academic performance, eligibility, and approval from the institution. Contact your department or academic office to understand whether branch change is allowed and what application process and deadlines apply."
+  },
+  {
+    "id": 8,
+    "category": "Admissions",
+    "question": "What is lateral entry admission?",
+    "variations": ["Can diploma students join engineering directly in second year?", "What does direct second-year admission mean?", "How can diploma holders take engineering admission?", "Who is eligible for lateral entry?", "What is the lateral entry process?"],
+    "answer": "Lateral entry is an admission route through which eligible diploma holders or other candidates recognised under applicable rules may enter an engineering degree programme directly in a later year, commonly the second year. Eligibility, entrance requirements, seat availability, and admission procedures depend on the relevant authority and institution. Check the current official admission brochure for details."
+  },
+  {
+    "id": 9,
+    "category": "Admissions",
+    "question": "How can I cancel my college admission?",
+    "variations": ["What is the admission cancellation process?", "Can I withdraw my college admission?", "How do I leave a college after admission?", "Where should I apply for admission cancellation?", "How can I get my admission cancelled?"],
+    "answer": "To cancel your admission, contact the college admission office and request the official cancellation procedure. You may need to submit a written application, identity details, admission documents, and fee receipts. Ask for an acknowledgement of your cancellation request and information about any applicable refund rules. Refund eligibility depends on the relevant official policy and deadlines."
+  },
+  {
+    "id": 10,
+    "category": "Admissions",
+    "question": "How can I get an admission confirmation letter?",
+    "variations": ["Where can I download my admission letter?", "How do I get proof of admission?", "Can the college provide an admission confirmation document?", "How can I obtain my admission certificate?", "Where can I collect my admission confirmation?"],
+    "answer": "After your admission is confirmed, check the student portal or contact the admission office to ask how the confirmation letter is issued. Some institutions provide a downloadable document, while others issue it through the administrative office. Keep your application number, admission details, and payment receipt available when requesting the document."
+  },
+  {
+    "id": 11,
+    "category": "Admissions",
+    "question": "What should I do if I made a mistake in my admission form?",
+    "variations": ["Can I correct my admission application?", "How do I edit incorrect admission details?", "I entered wrong information in my admission form.", "Can I update my submitted application?", "How can I fix an error in my admission form?"],
+    "answer": "If you notice an error in your admission form, check whether the official portal provides an edit or correction facility. If the form has already been submitted or editing is unavailable, contact the admission office immediately. Explain the mistake and ask which supporting documents or correction request are required. Do not submit duplicate applications unless instructed."
+  },
+  {
+    "id": 12,
+    "category": "Admissions",
+    "question": "Can I get admission after taking a gap year?",
+    "variations": ["Can students with a study gap apply?", "Is a gap year allowed for engineering admission?", "Can I join college after one year break?", "Does a study gap affect admission?", "What documents are needed for a gap year?"],
+    "answer": "Students who have taken a gap year may be eligible for admission if they meet the applicable academic and admission requirements. Some institutions or admission authorities may ask for a gap certificate or an explanation of the break. Check the current admission guidelines and confirm the required documents with the admission office."
+  },
+  {
+    "id": 13,
+    "category": "Admissions",
+    "question": "What is a transfer certificate?",
+    "variations": ["Why is a leaving certificate required?", "What does a transfer certificate mean?", "How can I get my school leaving certificate?", "Is a transfer certificate needed for college admission?", "What is the purpose of a TC?"],
+    "answer": "A transfer certificate, sometimes called a leaving certificate, is an official document issued by an educational institution when a student leaves it. It generally confirms that the student studied at that institution and has completed the required leaving formalities. Colleges may request it during admission. Contact your previous institution to obtain it."
+  },
+  {
+    "id": 14,
+    "category": "Admissions",
+    "question": "Can I apply to multiple colleges?",
+    "variations": ["Is it possible to apply to more than one college?", "Can I submit several college applications?", "Should I apply to different engineering colleges?", "Can I keep multiple admission options?", "Am I allowed to register for multiple colleges?"],
+    "answer": "Students may generally apply to multiple colleges if the relevant admission process allows it. However, they should carefully check application fees, eligibility, counselling rules, and deadlines. If a centralised counselling process is used, follow its preference and seat-allotment instructions. Confirm the rules before accepting or cancelling any admission."
+  },
+  {
+    "id": 15,
+    "category": "Admissions",
+    "question": "What should I do after my college admission is confirmed?",
+    "variations": ["What are the next steps after admission?", "How do I complete the admission process?", "What should a newly admitted student do?", "What happens after getting an admission seat?", "How can I prepare for my first day of college?"],
+    "answer": "After admission confirmation, complete any pending document verification and fee payment requirements. Collect your student identity card or instructions for obtaining it, check your department and timetable, and learn how to access the student portal. Attend orientation sessions and follow official announcements about classes, facilities, and academic activities."
+  },
+  {
+    "id": 16,
+    "category": "Fees and Scholarships",
+    "question": "How can I pay my college fees?",
+    "variations": ["What is the fee payment process?", "Can I pay my fees online?", "Where can I submit my college fees?", "How do students make fee payments?", "What payment methods are available for college fees?"],
+    "answer": "Students should check the official college fee notice or student portal to understand the available payment methods. Depending on the college, fees may be paid through an online payment gateway, bank transfer, demand draft, or at the accounts office. Before making a payment, verify the amount and payment details. Always save the payment receipt or transaction confirmation as proof."
+  },
+  {
+    "id": 17,
+    "category": "Fees and Scholarships",
+    "question": "How can I apply for a scholarship?",
+    "variations": ["What is the scholarship application process?", "How do I register for a scholarship?", "Where can I submit my scholarship form?", "How can students get financial assistance?", "What are the steps to apply for a scholarship?"],
+    "answer": "To apply for a scholarship, first identify a scheme for which you may be eligible. Read its eligibility conditions, required documents, income limits, and application instructions carefully. Register on the official scholarship portal, complete the application form, upload the required documents, and submit it before the deadline. Keep a copy of the submitted application and regularly check its status. You can also contact your college scholarship section for guidance."
+  },
+  {
+    "id": 18,
+    "category": "Fees and Scholarships",
+    "question": "Which documents are required for a scholarship application?",
+    "variations": ["What documents should I upload for a scholarship?", "Which certificates are needed for scholarship registration?", "What paperwork is required for financial aid?", "Do I need an income certificate for a scholarship?", "What documents should I keep ready before applying?"],
+    "answer": "The required documents depend on the scholarship scheme. Commonly requested documents may include an Aadhaar card, previous academic marksheets, admission confirmation, fee receipt, bank passbook details, income certificate, domicile certificate, category certificate, and a passport-size photograph. Some schemes may require additional documents. Always check the official scheme guidelines and ensure that uploaded documents are clear, valid, and up to date."
+  },
+  {
+    "id": 19,
+    "category": "Fees and Scholarships",
+    "question": "How can I check my scholarship application status?",
+    "variations": ["How do I track my scholarship form?", "Has my scholarship application been approved?", "Where can I see my scholarship status?", "How can I know whether my scholarship is verified?", "How do I check my scholarship progress online?"],
+    "answer": "You can check your scholarship application status by logging in to the official scholarship portal using your registered login details. Open the application or tracking section and check the latest status. It may show whether the application is submitted, under verification, approved, rejected, or sent for correction. If the status does not change for a long time, contact the scholarship helpdesk or your college scholarship section."
+  },
+  {
+    "id": 20,
+    "category": "Fees and Scholarships",
+    "question": "What should I do if my scholarship application is rejected?",
+    "variations": ["Why was my scholarship form rejected?", "How can I solve a rejected scholarship application?", "Can I correct my rejected scholarship form?", "What happens if my scholarship is not approved?", "How do I apply again after scholarship rejection?"],
+    "answer": "If your scholarship application is rejected, first read the rejection reason displayed on the official portal. Common reasons may include incorrect information, missing documents, eligibility issues, or verification problems. Contact your college scholarship section or the scheme helpdesk to understand the reason and ask whether correction or reapplication is allowed. Do not submit another application without checking the official instructions."
+  },
+  {
+    "id": 21,
+    "category": "Fees and Scholarships",
+    "question": "What is an income certificate and why is it required?",
+    "variations": ["Why do scholarship forms ask for an income certificate?", "How can I use my family income certificate?", "Is an income certificate compulsory for scholarships?", "What does a family income certificate show?", "Why is income proof needed for financial assistance?"],
+    "answer": "An income certificate is an official document that states the annual income of an individual or family, as required by the relevant authority. Many scholarship schemes use it to check whether an applicant meets their income-related eligibility conditions. Students should obtain the certificate from the appropriate government authority and ensure that it is valid for the period required by the scheme."
+  },
+  {
+    "id": 22,
+    "category": "Fees and Scholarships",
+    "question": "Can I apply for more than one scholarship?",
+    "variations": ["Is it possible to apply for two scholarships?", "Can students receive multiple scholarships?", "Am I allowed to submit multiple scholarship forms?", "Can I apply for different financial aid schemes?", "Can I get two scholarships in the same academic year?"],
+    "answer": "Students may be allowed to apply for different scholarship schemes, but receiving benefits from multiple schemes depends on their individual rules. Some schemes do not allow students to receive another scholarship or financial benefit for the same purpose. Before applying, carefully read the conditions of each scheme and confirm the rules with the scholarship authority or college scholarship section."
+  },
+  {
+    "id": 23,
+    "category": "Fees and Scholarships",
+    "question": "What should I do if my scholarship payment is delayed?",
+    "variations": ["Why has my scholarship amount not been received?", "My scholarship payment is pending. What should I do?", "How can I solve a delayed scholarship payment?", "When will my scholarship money be credited?", "What if my scholarship amount is not transferred?"],
+    "answer": "If your scholarship payment is delayed, log in to the official scholarship portal and check the application and payment status. Verify that your bank details are correct and that your bank account is active. Check whether any verification or document-related action is pending. If the payment is still delayed, contact the scholarship helpdesk or your college scholarship section with your application number and relevant details."
+  },
+  {
+    "id": 24,
+    "category": "Fees and Scholarships",
+    "question": "How can I get a college fee receipt?",
+    "variations": ["Where can I download my fee receipt?", "How do I get proof of fee payment?", "Can I collect my fee receipt online?", "I paid my fees but did not receive a receipt.", "How can I get a duplicate fee receipt?"],
+    "answer": "After paying your college fees, check the student portal or payment confirmation page for an option to download the receipt. If the receipt is not available, contact the college accounts office and provide your payment date, transaction reference number, and student details. If you need a duplicate receipt, ask the accounts office about its procedure."
+  },
+  {
+    "id": 25,
+    "category": "Fees and Scholarships",
+    "question": "Can I pay my college fees in instalments?",
+    "variations": ["Does the college allow fee instalments?", "Can I pay my fees in parts?", "Is there an option for monthly fee payment?", "How can I request a fee instalment facility?", "Can I get extra time to pay my college fees?"],
+    "answer": "Fee instalment facilities depend on the college's official fee policy. Students who cannot pay the full amount at once should contact the accounts office or student support section and explain their situation. Ask whether instalments, an extension, or any other payment arrangement is available. Do not assume that an instalment facility is approved until you receive official confirmation."
+  },
+  {
+    "id": 26,
+    "category": "Fees and Scholarships",
+    "question": "How can I request a college fee refund?",
+    "variations": ["What is the fee refund process?", "Can I get my admission fees back?", "How do I apply for a fee refund?", "What should I do to claim a college fee refund?", "Where can I submit a refund request?"],
+    "answer": "To request a fee refund, contact the college accounts or admission office and ask for the official refund procedure. You may need to submit a written application along with your fee receipt, admission details, bank information, and other required documents. Refund eligibility and the amount depend on the applicable college rules and official refund guidelines. Keep a copy of your request for future reference."
+  },
+  {
+    "id": 27,
+    "category": "Fees and Scholarships",
+    "question": "What should I do if I entered incorrect details in my scholarship form?",
+    "variations": ["Can I edit my submitted scholarship application?", "How do I correct a mistake in my scholarship form?", "I entered wrong information in my scholarship application.", "Can I update my scholarship details after submission?", "How can I fix incorrect scholarship information?"],
+    "answer": "If you entered incorrect details in your scholarship application, first check whether the official portal provides an edit or correction option. Some portals allow changes only during a correction period or after the application is returned for correction. If editing is not available, contact the scholarship helpdesk or college scholarship section for instructions. Do not create another application unless the official authority advises you to do so."
+  },
+  {
+    "id": 28,
+    "category": "Fees and Scholarships",
+    "question": "What is the difference between a scholarship and a fee concession?",
+    "variations": ["Are scholarships and fee concessions the same?", "How is a fee concession different from financial aid?", "What does fee relaxation mean?", "Does a scholarship reduce college fees?", "What is the meaning of a fee concession?"],
+    "answer": "A scholarship is financial assistance provided to eligible students according to the conditions of a particular scheme. A fee concession is a reduction or waiver of some part of the fees, usually granted under specific institutional or government rules. The amount, eligibility, and payment method may differ. Students should check the relevant scheme or college policy to understand which benefit applies to them."
+  },
+  {
+    "id": 29,
+    "category": "Fees and Scholarships",
+    "question": "How can I contact the college scholarship section?",
+    "variations": ["Where can I get help with my scholarship form?", "Who should I contact for scholarship-related problems?", "How can I speak to the scholarship department?", "Where is the college scholarship office?", "Who can guide me about scholarship documents?"],
+    "answer": "For scholarship-related assistance, contact the college scholarship section, student support office, or designated scholarship coordinator. You can visit the office during working hours or use the official college email address or contact number. Keep your student ID, application number, and relevant documents ready so that the staff can understand your issue and guide you properly."
+  },
+  {
+    "id": 30,
+    "category": "Fees and Scholarships",
+    "question": "What should I do if my bank details are incorrect in my scholarship application?",
+    "variations": ["How can I change my scholarship bank account details?", "I entered the wrong account number in my scholarship form.", "Can I update my bank details after submitting the form?", "What happens if scholarship money is sent to the wrong account?", "How do I correct incorrect bank information?"],
+    "answer": "If your bank details are incorrect, check the official scholarship portal to see whether corrections are allowed. Contact the scholarship helpdesk or college scholarship section immediately and ask how to update the information. You may be asked to provide a bank passbook copy or other proof. Also confirm that your account is active and that the account holder details match the required records. Never share your banking password, PIN, or OTP with anyone."
+  },
+  {
+    "id": 31,
+    "category": "Academics",
+    "question": "How can I get my academic syllabus?",
+    "variations": ["Where can I find my course syllabus?", "How do I download the syllabus?", "Where is the subject-wise syllabus available?", "How can I check what topics are included in my course?", "Where can I get the latest syllabus?"],
+    "answer": "Students can obtain their academic syllabus from the official college website, student portal, department office, or subject faculty. The syllabus usually contains subject names, units, topics, learning objectives, and sometimes recommended textbooks. Students should always follow the latest syllabus provided by their department and check for any official updates during the semester."
+  },
+  {
+    "id": 32,
+    "category": "Academics",
+    "question": "Where can I get study materials for my subjects?",
+    "variations": ["How can I access notes for my subjects?", "Where do teachers upload study material?", "Can I get lecture notes online?", "Where can I find subject PDFs and presentations?", "How do I collect study resources?"],
+    "answer": "Students can collect study materials from their subject teachers, the college learning management system, student portal, department resources, or official class communication groups. Materials may include lecture notes, presentations, reference books, question banks, and practical documents. If a particular topic or resource is unavailable, students should ask the concerned subject teacher for guidance."
+  },
+  {
+    "id": 33,
+    "category": "Academics",
+    "question": "How can I contact my subject teacher?",
+    "variations": ["How do I communicate with my faculty?", "Where can I find my teacher's contact details?", "How can I ask my professor an academic question?", "Who should I contact for subject-related doubts?", "How can I get guidance from my subject faculty?"],
+    "answer": "Students can contact their subject teacher through the official college email, learning management system, scheduled consultation hours, or other communication channels approved by the college. For academic doubts, mention the subject name and clearly explain the problem. Students should communicate respectfully and follow the faculty member's preferred communication method."
+  },
+  {
+    "id": 34,
+    "category": "Academics",
+    "question": "What should I do if I do not understand a topic?",
+    "variations": ["How can I clear my academic doubts?", "What if I am struggling with a subject?", "Where can I get extra academic help?", "How do I understand difficult concepts?", "Can teachers help me with topics I find difficult?"],
+    "answer": "If you find a topic difficult, first revise the class notes and identify the exact concept you do not understand. Ask your subject teacher for clarification and discuss your doubts with classmates or study groups. You can also use recommended textbooks, educational videos, and practice questions. Regular revision and solving examples can help improve your understanding."
+  },
+  {
+    "id": 35,
+    "category": "Academics",
+    "question": "How can I submit my assignments?",
+    "variations": ["Where should I upload my assignments?", "What is the assignment submission process?", "Can I submit assignments online?", "How do I give my completed assignment to the teacher?", "Where can I check assignment submission instructions?"],
+    "answer": "Assignment submission methods depend on the subject teacher and college instructions. Students may be asked to upload assignments through the learning management system, submit them by email, or provide printed copies. Read the instructions carefully, follow the required format, and submit before the announced deadline. Keep a copy of your submitted work or submission confirmation."
+  },
+  {
+    "id": 36,
+    "category": "Academics",
+    "question": "What happens if I miss an assignment deadline?",
+    "variations": ["Can I submit an assignment late?", "What if I forget to submit my assignment?", "Will my teacher accept a late assignment?", "How do I request an extension for an assignment?", "Can I get extra time to complete my assignment?"],
+    "answer": "If you miss an assignment deadline, contact the concerned subject teacher as soon as possible. Explain the reason for the delay and politely ask whether late submission or an extension is permitted. Acceptance of late work and any marks deduction depend on the subject teacher's instructions and college academic policy. Do not assume that late submission will automatically be accepted."
+  },
+  {
+    "id": 37,
+    "category": "Academics",
+    "question": "How can I prepare a good academic project?",
+    "variations": ["What are the steps to complete a college project?", "How do I start my academic project?", "What should be included in a project?", "How can I make my project better?", "How do I plan and develop a semester project?"],
+    "answer": "To prepare a good academic project, first understand the problem statement and define clear objectives. Select a suitable topic, conduct background research, identify the tools and technologies required, and prepare a project plan. Develop the solution step by step, test its functionality, and document the work properly. Include the introduction, objectives, methodology, implementation, results, conclusion, and references in the report. Follow your faculty guide's instructions throughout the project."
+  },
+  {
+    "id": 38,
+    "category": "Academics",
+    "question": "How can I improve my academic performance?",
+    "variations": ["How can I score better marks?", "What should I do to improve my studies?", "How can I become better in academics?", "How do I manage my study routine?", "What habits can help me perform well in college?"],
+    "answer": "To improve academic performance, prepare a realistic study timetable and follow it consistently. Attend lectures regularly, take clear notes, revise topics after class, and complete assignments on time. Practise previous question papers and focus more on topics that you find difficult. Ask teachers for feedback and track your progress regularly. Maintaining a balance between studies, practical work, and rest can also support better learning."
+  },
+  {
+    "id": 39,
+    "category": "Academics",
+    "question": "Where can I find the academic calendar?",
+    "variations": ["How can I check the college academic schedule?", "Where is the semester calendar available?", "How do I know the important academic dates?", "Where can I download the academic calendar?", "How can I check semester activities and holidays?"],
+    "answer": "The academic calendar is generally published on the official college website, student portal, or department notice board. It may include semester commencement dates, examination periods, holidays, academic activities, and other important events. Students should check the latest version and regularly look for official updates or changes announced by the college."
+  },
+  {
+    "id": 40,
+    "category": "Academics",
+    "question": "What is the difference between a lecture and a practical session?",
+    "variations": ["How are theory and practical classes different?", "What happens during a practical session?", "What is taught in lecture classes?", "Why are practical sessions important?", "How do theory classes differ from laboratory classes?"],
+    "answer": "A lecture is mainly focused on explaining concepts, principles, and theoretical knowledge related to a subject. A practical session allows students to apply that knowledge through experiments, programming exercises, demonstrations, or laboratory activities. Both are important because lectures build conceptual understanding while practical sessions develop hands-on skills and problem-solving abilities."
+  },
+  {
+    "id": 41,
+    "category": "Academics",
+    "question": "How can I get a project guide or mentor?",
+    "variations": ["Who will guide me in my academic project?", "How do I select a project mentor?", "Where can I find a faculty project guide?", "Can a teacher help me with my project?", "How can I request project guidance?"],
+    "answer": "Students should check their department's project guidelines to understand how project guides are assigned or selected. Depending on the process, students may be allotted a faculty guide or asked to approach a suitable faculty member. Discuss your project idea, objectives, and area of interest with the faculty member. Follow the department's official instructions for guide allocation and project approval."
+  },
+  {
+    "id": 42,
+    "category": "Academics",
+    "question": "Can I use online courses to improve my technical skills?",
+    "variations": ["Are online courses useful for engineering students?", "Where can I learn additional technical skills?", "Can I take courses outside my college syllabus?", "How can I improve my programming knowledge online?", "Do online certifications help students?"],
+    "answer": "Yes, online courses can help students learn additional technical skills and explore topics beyond their college syllabus. Students can use educational platforms to study programming, artificial intelligence, data science, communication, and other subjects. Choose courses that match your interests and learning goals. Practise what you learn through small projects and check whether the course offers a recognised certificate if certification is important to you."
+  },
+  {
+    "id": 43,
+    "category": "Academics",
+    "question": "What should I do if I miss a lecture?",
+    "variations": ["How can I cover a missed class?", "What if I am absent from a lecture?", "How do I get notes for a missed lecture?", "Can I ask my teacher about a missed topic?", "How can I catch up with the syllabus after being absent?"],
+    "answer": "If you miss a lecture, collect the notes and learning materials from a classmate or the subject teacher. Check whether the lecture presentation or recording is available through the college learning platform. Review the missed topic and complete any related work. If you have difficulty understanding the material, ask your teacher for clarification. Also check your attendance record and follow the college attendance requirements."
+  },
+  {
+    "id": 44,
+    "category": "Academics",
+    "question": "How can I check my internal assessment marks?",
+    "variations": ["Where can I see my internal marks?", "How do I know my IA score?", "Can I check my continuous assessment marks online?", "Where are subject-wise internal marks displayed?", "How can I get my internal assessment result?"],
+    "answer": "Internal assessment marks may be shared through the student portal, learning management system, department notice board, or directly by the subject teacher. Check the official platform or ask your faculty when the marks will be displayed. If you notice an error or have a question about your score, contact the concerned teacher and follow the official process for clarification."
+  },
+  {
+    "id": 45,
+    "category": "Academics",
+    "question": "What academic support is available for students?",
+    "variations": ["Where can I get academic guidance in college?", "Does the college provide extra academic support?", "Who can help me if I am weak in a subject?", "Are there mentoring facilities for students?", "How can I get help with my studies?"],
+    "answer": "Academic support may be available through subject teachers, faculty mentors, academic advisors, department coordinators, remedial sessions, peer-learning groups, and library resources. Students who are facing difficulties should approach their faculty mentor or department office to understand the support facilities available. The type of assistance and its schedule may vary depending on the department and college."
+  },
+  {
+    "id": 46,
+    "category": "Examinations",
+    "question": "How can I check my examination timetable?",
+    "variations": ["Where can I find the exam schedule?", "When will my semester exams start?", "How do I download the examination timetable?", "Where are exam dates announced?", "How can I know my paper dates?"],
+    "answer": "The examination timetable is generally published on the official college website, examination portal, student portal, or department notice board. Download the latest timetable and verify your subject names, examination dates, timings, and any instructions. Check official announcements regularly because examination schedules may be revised."
+  },
+  {
+    "id": 47,
+    "category": "Examinations",
+    "question": "How can I download my examination hall ticket?",
+    "variations": ["Where can I get my exam admit card?", "How do I print my hall ticket?", "When will the examination admit card be available?", "How can I access my exam entry ticket?", "Where can I download my semester exam hall ticket?"],
+    "answer": "If the institution provides online hall tickets, log in to the official examination or student portal and look for the hall ticket section. Download and print the document if required. Check that your name, photograph, seat number, subjects, and examination centre details are correct. Contact the examination office if the hall ticket is unavailable or contains an error."
+  },
+  {
+    "id": 48,
+    "category": "Examinations",
+    "question": "What should I carry to the examination hall?",
+    "variations": ["What items are allowed during exams?", "What should I bring on exam day?", "Do I need my hall ticket for the exam?", "Which documents are required in the exam room?", "What are the exam day essentials?"],
+    "answer": "Students should carry the required hall ticket or admit card and a valid identity card if instructed by the institution. Bring permitted stationery and any other materials specifically allowed for the examination. Check the exam instructions for prohibited items, reporting time, and seating information. Avoid carrying unauthorised electronic devices or study material into the examination hall."
+  },
+  {
+    "id": 49,
+    "category": "Examinations",
+    "question": "What happens if I miss my semester examination?",
+    "variations": ["Can I retake an exam I missed?", "What if I am absent for my university paper?", "How do I report a missed examination?", "Can I get another chance after missing an exam?", "What should I do if I cannot attend an exam?"],
+    "answer": "If you miss an examination, contact the examination office or department immediately and explain the reason. Ask whether any supplementary, re-examination, or special consideration process is available under the applicable rules. Supporting documents may be required in some situations. Permission to take another examination is not automatic and depends on the institution's examination regulations."
+  },
+  {
+    "id": 50,
+    "category": "Examinations",
+    "question": "How can I prepare for semester examinations?",
+    "variations": ["What is the best way to study for semester exams?", "How should I plan my exam preparation?", "How can I revise the syllabus before exams?", "Give me tips to prepare for university papers.", "How do I study effectively for examinations?"],
+    "answer": "Start by checking the complete syllabus and dividing it into manageable topics. Prepare a timetable that gives more time to difficult subjects and includes regular revision. Study from class notes and recommended textbooks, practise numerical problems and previous question papers, and clarify doubts with teachers. Take short breaks and get enough sleep to maintain concentration during preparation."
+  },
+  {
+    "id": 51,
+    "category": "Examinations",
+    "question": "How can I check my examination results?",
+    "variations": ["Where can I see my semester result?", "How do I download my marksheet?", "When will exam results be declared?", "How can I check my university result online?", "Where can I find my subject-wise marks?"],
+    "answer": "Students can usually check examination results through the official university or college result portal. Enter the required details, such as seat number, registration number, or student credentials. Review the displayed marks and download the result if available. If the result is missing or contains an error, contact the examination section for assistance."
+  },
+  {
+    "id": 52,
+    "category": "Examinations",
+    "question": "What is a supplementary examination?",
+    "variations": ["What does a backlog exam mean?", "Can I reappear for a failed subject?", "What is a re-examination?", "How can I clear a failed subject?", "When can students take supplementary papers?"],
+    "answer": "A supplementary examination is an additional examination opportunity provided under certain academic regulations to students who have not cleared a subject or examination. The eligibility, application process, fees, and schedule depend on the university or institution. Students should check the official examination notification and complete the required registration within the announced period."
+  },
+  {
+    "id": 53,
+    "category": "Examinations",
+    "question": "How can I apply for revaluation of my answer sheet?",
+    "variations": ["Can I get my exam paper rechecked?", "What is the revaluation process?", "How do I request a marks review?", "Where can I apply for answer sheet verification?", "Can my examination marks be checked again?"],
+    "answer": "If you are not satisfied with your examination marks, check whether the university provides revaluation, photocopy, or verification facilities. Read the official notification, confirm the application deadline and applicable fee, and submit the request through the prescribed method. Keep the payment receipt and application acknowledgement. The result of revaluation depends on the official assessment process."
+  },
+  {
+    "id": 54,
+    "category": "Examinations",
+    "question": "What is the difference between internal and external examinations?",
+    "variations": ["How are internal and university exams different?", "What does internal assessment mean?", "What is an external semester examination?", "Are IA and end-sem exams different?", "How are internal and external marks calculated?"],
+    "answer": "Internal examinations and assessments are conducted or managed by the institution during the academic term and may include tests, assignments, practical work, or presentations. External examinations are generally conducted under the university or authorised examination system. Their weightage and assessment rules depend on the course curriculum and applicable academic regulations."
+  },
+  {
+    "id": 55,
+    "category": "Examinations",
+    "question": "What should I do if there is an error on my hall ticket?",
+    "variations": ["My exam admit card has incorrect details.", "How can I correct my hall ticket?", "What if my name is wrong on the exam ticket?", "Where can I report an admit card mistake?", "How do I fix incorrect examination details?"],
+    "answer": "If you find an error on your hall ticket, contact the college examination section immediately. Explain the incorrect information and provide supporting documents such as your identity card or registration details. Follow the correction instructions and obtain an updated hall ticket if one is issued. Do not wait until the examination day to report the problem."
+  },
+  {
+    "id": 56,
+    "category": "Examinations",
+    "question": "What are the rules for practical examinations?",
+    "variations": ["How are lab exams conducted?", "What should I prepare for a practical exam?", "Are practical examinations compulsory?", "What happens during a laboratory examination?", "What are the practical exam instructions?"],
+    "answer": "Practical examination rules depend on the subject and institution. Students may be assessed on laboratory work, experiments, programming tasks, viva questions, records, or project demonstrations. Prepare the prescribed experiments and practical journal, understand the concepts behind each activity, and follow laboratory safety instructions. Check the subject teacher's guidance for the exact examination format."
+  },
+  {
+    "id": 57,
+    "category": "Examinations",
+    "question": "What is a backlog in college?",
+    "variations": ["What does having a backlog mean?", "What is a failed subject called?", "How do students clear backlogs?", "Does a backlog affect academic progress?", "What happens if I fail one subject?"],
+    "answer": "A backlog generally refers to a subject or examination that a student has not successfully cleared according to the applicable academic rules. Students may need to register for and pass a later examination to clear it. Check the university regulations for attempt limits, registration procedures, and progression requirements. Prepare the subject carefully and seek academic support if needed."
+  },
+  {
+    "id": 58,
+    "category": "Examinations",
+    "question": "How can I improve my performance in written exams?",
+    "variations": ["How should I write answers in university exams?", "How can I score more marks in theory papers?", "What are good answer-writing techniques?", "How do I manage time during a written exam?", "How can I present exam answers properly?"],
+    "answer": "Read each question carefully and plan your answers according to the marks allotted. Use clear headings, relevant points, diagrams, examples, and steps wherever appropriate. Manage time so that you can attempt all required questions and review your answers before submitting. Practise writing answers within a time limit and study the question paper pattern when it is officially available."
+  },
+  {
+    "id": 59,
+    "category": "Examinations",
+    "question": "What should I do if I lose my examination hall ticket?",
+    "variations": ["I lost my admit card. How can I get another one?", "Can I download my hall ticket again?", "How do I get a duplicate exam ticket?", "What if my hall ticket is missing?", "Where can I request a replacement admit card?"],
+    "answer": "If you lose your hall ticket, first check whether it can be downloaded again from the official examination portal. If not, contact the examination section and ask about the procedure for obtaining a duplicate copy. You may need to provide your registration details and identity proof. Follow the official instructions before the examination date."
+  },
+  {
+    "id": 60,
+    "category": "Examinations",
+    "question": "How can I know whether I passed a subject?",
+    "variations": ["What are the passing criteria for a subject?", "How many marks are needed to pass?", "How do I check if I cleared my paper?", "What is the minimum passing score?", "How can I understand my subject result?"],
+    "answer": "To know whether you have passed a subject, check your official result and compare your marks with the passing criteria prescribed by the university or institution. Some courses may have separate minimum requirements for theory, practical, internal, or external components. Refer to the applicable examination regulations rather than assuming one passing mark applies to every subject."
+  },
+  {
+    "id": 61,
+    "category": "Placements and Internships",
+    "question": "How can I register for campus placements?",
+    "variations": ["How do I participate in college placements?", "Where can I register for placement drives?", "What is the campus placement registration process?", "How can I apply for companies visiting college?", "How do I join the placement process?"],
+    "answer": "Students should follow announcements from the college placement cell and register through the official process. Check eligibility criteria, academic requirements, registration deadlines, and company-specific instructions. Prepare an updated resume and keep relevant academic and project information ready. Attend placement orientations and follow all instructions communicated by the placement team."
+  },
+  {
+    "id": 62,
+    "category": "Placements and Internships",
+    "question": "How can I prepare a professional resume?",
+    "variations": ["How do I create a CV as a student?", "What should I include in my resume?", "How can I make my resume better?", "What is the correct resume format for freshers?", "How do I write a resume without work experience?"],
+    "answer": "A student resume should clearly present contact information, education, technical skills, projects, internships, certifications, achievements, and relevant extracurricular activities. Use simple formatting, concise descriptions, and action words. Highlight your actual contributions and avoid adding skills or experience you cannot explain. Review spelling and grammar and customise the resume for the role you are applying for."
+  },
+  {
+    "id": 63,
+    "category": "Placements and Internships",
+    "question": "Where can I find internship opportunities?",
+    "variations": ["How can I search for internships?", "Which platforms offer student internships?", "Where can engineering students apply for internships?", "How do I get an internship during college?", "How can I find work-from-home internships?"],
+    "answer": "Students can search for internships through official company career pages, college placement cells, professional networking platforms, recognised internship portals, and faculty recommendations. Filter opportunities according to your course, skills, interests, location, and availability. Verify the organisation and internship details before applying, and be cautious of opportunities that ask for suspicious payments or sensitive information."
+  },
+  {
+    "id": 64,
+    "category": "Placements and Internships",
+    "question": "What skills are important for campus placements?",
+    "variations": ["Which skills should I learn for getting a job?", "What do companies expect from freshers?", "How can I become placement ready?", "What technical and soft skills are needed?", "Which skills improve job opportunities?"],
+    "answer": "Important placement skills include subject knowledge, problem-solving, programming or other role-specific technical abilities, communication, teamwork, adaptability, and time management. Students should also practise aptitude questions, interviews, and explaining their projects. The exact skills vary by company and job role, so review job descriptions and prepare accordingly."
+  },
+  {
+    "id": 65,
+    "category": "Placements and Internships",
+    "question": "How can I prepare for a technical interview?",
+    "variations": ["What should I study for a technical interview?", "How do I clear a coding interview?", "What questions are asked in technical rounds?", "How can I improve my technical interview skills?", "How should engineering students prepare for interviews?"],
+    "answer": "Start by revising the fundamentals related to the job role, such as programming, data structures, databases, networking, or core engineering subjects. Practise problem-solving and explain your approach clearly. Be ready to discuss your projects, tools, decisions, and challenges. Solve practice questions, conduct mock interviews, and review areas where you need improvement."
+  },
+  {
+    "id": 66,
+    "category": "Placements and Internships",
+    "question": "How can I prepare for an HR interview?",
+    "variations": ["What questions are asked in HR rounds?", "How do I answer tell me about yourself?", "How can I improve my interview communication?", "What should I say in an HR interview?", "How do I prepare for a personal interview?"],
+    "answer": "Prepare clear and honest answers about your background, education, interests, strengths, areas for improvement, projects, and career goals. Research the organisation and understand the role. Practise common questions such as introducing yourself and explaining why you want the position. Listen carefully, speak confidently, and avoid memorising answers word for word."
+  },
+  {
+    "id": 67,
+    "category": "Placements and Internships",
+    "question": "What is the difference between an internship and a full-time job?",
+    "variations": ["How is an internship different from employment?", "What does an intern do?", "Is an internship a permanent job?", "Why should students complete internships?", "What is the purpose of an internship?"],
+    "answer": "An internship is usually a temporary learning or work experience that helps students gain practical exposure and develop professional skills. A full-time job is an employment arrangement in which a person works in an ongoing role under agreed employment conditions. Internships may be paid or unpaid, while job terms depend on the employer. An internship can provide useful experience but does not guarantee a permanent job."
+  },
+  {
+    "id": 68,
+    "category": "Placements and Internships",
+    "question": "How can I create a good LinkedIn profile?",
+    "variations": ["How do I make a LinkedIn account professional?", "What should students add to LinkedIn?", "How can LinkedIn help me find internships?", "What information should be in my LinkedIn profile?", "How do I improve my professional online presence?"],
+    "answer": "Create a clear profile with a professional photograph, informative headline, education details, skills, projects, certifications, and a short introduction. Describe your work honestly and include links to relevant project portfolios or repositories. Connect with classmates, faculty, alumni, and professionals respectfully. Keep your profile updated and use it to learn about career opportunities."
+  },
+  {
+    "id": 69,
+    "category": "Placements and Internships",
+    "question": "How can I get a certificate after completing an internship?",
+    "variations": ["Will I receive an internship completion certificate?", "How do I request my internship certificate?", "Where can I download my internship certificate?", "What proof do I get after an internship?", "Can I add my internship certificate to my resume?"],
+    "answer": "After completing an internship, check the organisation's completion requirements, such as submitting assigned work, reports, or project demonstrations. Contact the internship coordinator or authorised representative to ask about the certificate process. Verify that the certificate contains accurate details such as your name, internship role, organisation, and duration before using it in your resume."
+  },
+  {
+    "id": 70,
+    "category": "Placements and Internships",
+    "question": "What should I include in my project portfolio?",
+    "variations": ["How can I showcase my technical projects?", "What is a student project portfolio?", "Where can I display my coding projects?", "How do I make a portfolio for placements?", "What details should I add about my projects?"],
+    "answer": "A project portfolio should include selected projects, their objectives, technologies used, your individual contribution, and the problems solved. Add screenshots or demonstrations where appropriate and provide links to source code when it is safe and permitted to share. Explain the results and what you learned. Keep the portfolio organised and make sure all information is accurate."
+  },
+  {
+    "id": 71,
+    "category": "Placements and Internships",
+    "question": "How can I find a work-from-home internship?",
+    "variations": ["Where can I get remote internships?", "Are online internships available for students?", "How do I apply for a remote internship?", "Can I work as an intern from home?", "Which companies offer virtual internships?"],
+    "answer": "Search for remote internships on verified company career pages and recognised internship platforms. Use filters for remote work, role, skills, and duration. Read the responsibilities, eligibility, working hours, and payment conditions carefully. Check the organisation's identity and avoid offers that demand suspicious registration fees or promise unrealistic benefits."
+  },
+  {
+    "id": 72,
+    "category": "Placements and Internships",
+    "question": "What is an aptitude test in campus placements?",
+    "variations": ["What topics are included in placement aptitude tests?", "How can I prepare for an aptitude round?", "What is the purpose of an aptitude exam?", "Which questions are asked in aptitude tests?", "How do I practise placement aptitude?"],
+    "answer": "An aptitude test evaluates skills such as numerical ability, logical reasoning, verbal ability, and problem-solving. Some companies also include technical questions or coding assessments. Students can prepare by learning the basic concepts, solving timed practice questions, reviewing mistakes, and taking mock tests. The test pattern varies by organisation."
+  },
+  {
+    "id": 73,
+    "category": "Placements and Internships",
+    "question": "How should I explain my academic project in an interview?",
+    "variations": ["How do I present my project to an interviewer?", "What should I tell HR about my project?", "How can I explain my final-year project?", "What project details should I prepare for interviews?", "How do I describe my role in a team project?"],
+    "answer": "Begin by explaining the problem your project addresses and its main objective. Describe the technologies used, system design, your personal contribution, and important features. Explain one or two challenges and how you handled them. Be prepared to answer questions about your implementation and results. Clearly distinguish your own work from the contributions of other team members."
+  },
+  {
+    "id": 74,
+    "category": "Placements and Internships",
+    "question": "What should I do if I am not selected in a placement interview?",
+    "variations": ["How can I handle placement rejection?", "What if I fail a company interview?", "How do I improve after not getting selected?", "Can I participate in another placement drive?", "What should I learn after an interview rejection?"],
+    "answer": "Not being selected is an opportunity to identify areas for improvement. Review the interview experience and note the questions or skills that were challenging. Ask for feedback if it is available, practise those areas, and continue applying for suitable opportunities. Follow your college placement policy to understand participation rules for upcoming recruitment drives."
+  },
+  {
+    "id": 75,
+    "category": "Placements and Internships",
+    "question": "How can I choose the right internship for my career?",
+    "variations": ["Which internship should I select?", "How do I know if an internship is useful?", "Should I choose an internship based on my branch?", "What should I check before accepting an internship?", "How can I select an internship related to my goals?"],
+    "answer": "Choose an internship that matches your interests, learning goals, and career direction. Review the responsibilities, skills you will develop, mentorship, duration, working conditions, and organisation credibility. Prefer opportunities that provide meaningful tasks and practical learning. Do not choose an internship only for its title or certificate; consider the actual experience you will gain."
+  },
+  {
+    "id": 76,
+    "category": "Attendance",
+    "question": "How can I check my attendance percentage?",
+    "variations": ["Where can I see my attendance?", "How do I check my subject-wise attendance?", "Can I view my attendance online?", "How can I know how many classes I attended?", "Where is my attendance record available?"],
+    "answer": "Students can usually check attendance through the student portal, learning management system, department office, or subject teacher. Review the attendance recorded for each subject and compare it with the total conducted classes. If you notice missing or incorrect entries, contact the concerned teacher or department with the relevant dates and details."
+  },
+  {
+    "id": 77,
+    "category": "Attendance",
+    "question": "What is the minimum attendance required in college?",
+    "variations": ["How much attendance do I need to maintain?", "What percentage of attendance is compulsory?", "Can I appear for exams with low attendance?", "What is the college attendance requirement?", "How many lectures should I attend?"],
+    "answer": "The minimum attendance requirement depends on the university, institution, programme, and applicable academic regulations. Students should check the official attendance policy and ask their department if they are unsure. Do not rely on a general percentage because eligibility rules and any permitted exceptions may differ."
+  },
+  {
+    "id": 78,
+    "category": "Attendance",
+    "question": "What should I do if my attendance is marked incorrectly?",
+    "variations": ["My attendance is missing. How can I correct it?", "How do I report a wrong attendance entry?", "What if I was present but marked absent?", "Can my attendance record be updated?", "Who should I contact about an attendance mistake?"],
+    "answer": "If your attendance is recorded incorrectly, contact the subject teacher as soon as possible. Provide the date, class details, and any relevant evidence or information that may help verify your presence. If the issue is not resolved, follow the department's official attendance correction procedure. Keep track of the request until the record is reviewed."
+  },
+  {
+    "id": 79,
+    "category": "Attendance",
+    "question": "How can I improve my attendance?",
+    "variations": ["What can I do to attend more classes?", "How do I maintain good attendance?", "How can I avoid attendance shortage?", "What habits help students attend regularly?", "How can I manage my attendance properly?"],
+    "answer": "Prepare a weekly timetable and make attending classes a regular priority. Plan travel time, organise study materials in advance, and avoid unnecessary absences. Track your subject-wise attendance and check the academic calendar for important classes. If you have a genuine difficulty affecting attendance, discuss it with your faculty mentor or department office."
+  },
+  {
+    "id": 80,
+    "category": "Attendance",
+    "question": "Can I get attendance leave for medical reasons?",
+    "variations": ["What if I am absent due to illness?", "How do I apply for medical leave?", "Can medical documents support my absence?", "What is the process for medical leave in college?", "Who should I inform about illness-related absence?"],
+    "answer": "If illness prevents you from attending college, inform the concerned teacher or department according to the institution's procedure. Submit a leave application and medical documents if required. Approval and any attendance-related consideration depend on the applicable college and university rules. Keep copies of submitted documents and confirm that your request has been received."
+  },
+  {
+    "id": 81,
+    "category": "Attendance",
+    "question": "Does attendance affect examination eligibility?",
+    "variations": ["Can low attendance stop me from giving exams?", "Why is attendance important for exams?", "Will I be allowed to sit for semester exams?", "What happens if my attendance is short?", "Is attendance compulsory for examination registration?"],
+    "answer": "Attendance can be one of the conditions for examination eligibility, depending on the institution's academic regulations. Students who do not meet the required criteria may need to follow the official procedure for shortage or seek clarification from the department. Check your attendance regularly instead of waiting until examination registration."
+  },
+  {
+    "id": 82,
+    "category": "Attendance",
+    "question": "How can I calculate my attendance percentage?",
+    "variations": ["What is the formula for attendance?", "How do I calculate attended lectures percentage?", "How many classes have I attended in percentage?", "Can you explain attendance calculation?", "How is attendance percentage worked out?"],
+    "answer": "Attendance percentage is generally calculated by dividing the number of classes attended by the total number of classes conducted and multiplying the result by 100. For example, if a student attends 36 out of 40 classes, the attendance is 90 percent. Calculate each subject separately if the college maintains subject-wise attendance."
+  },
+  {
+    "id": 83,
+    "category": "Attendance",
+    "question": "What should I do if I miss classes due to a personal emergency?",
+    "variations": ["How do I inform college about an emergency absence?", "What if I cannot attend classes for personal reasons?", "Can I request leave for a family emergency?", "Who should I contact after missing classes?", "How can I explain an emergency absence to college?"],
+    "answer": "If a personal emergency prevents you from attending classes, inform your faculty mentor or department office as soon as reasonably possible. Submit a leave application and supporting documents if required by the institution. Ask how to cover missed lessons and assignments. Any attendance relaxation or special consideration depends on the official rules and approval process."
+  },
+  {
+    "id": 84,
+    "category": "Attendance",
+    "question": "Can I check attendance for individual subjects?",
+    "variations": ["How do I see attendance for each subject?", "Is subject-wise attendance available?", "Where can I check my lecture attendance separately?", "Can I see attendance of every course?", "How do I identify my low-attendance subjects?"],
+    "answer": "Many institutions provide subject-wise attendance through a student portal or department records. Open the attendance section and review the number of classes attended and conducted for each subject. If subject-wise information is not available online, ask the class coordinator or concerned teachers for the record. This helps you identify subjects that need attention."
+  },
+  {
+    "id": 85,
+    "category": "Attendance",
+    "question": "Who should I contact for an attendance-related problem?",
+    "variations": ["Which teacher handles attendance issues?", "Where can I report attendance problems?", "Who can correct my attendance record?", "How do I contact the attendance coordinator?", "Which college office manages attendance?"],
+    "answer": "For attendance-related problems, first contact the subject teacher or class coordinator. If the issue remains unresolved, approach your faculty mentor, department office, or the designated academic authority. Provide your student details, subject name, relevant dates, and a clear explanation of the issue."
+  },
+  {
+    "id": 86,
+    "category": "Campus Facilities",
+    "question": "How can I get a library membership?",
+    "variations": ["How do I register for the college library?", "Can students borrow books from the library?", "What is the library membership process?", "How can I get a library card?", "Who should I contact for library access?"],
+    "answer": "Students should contact the college library or check the library section of the student portal for membership instructions. Registration may require a student identity card and basic student information. After membership is activated, learn the borrowing limits, return periods, renewal process, and library rules. Ask library staff if you need help locating resources."
+  },
+  {
+    "id": 87,
+    "category": "Campus Facilities",
+    "question": "What are the library timings?",
+    "variations": ["When does the college library open?", "What time does the library close?", "Can I visit the library after lectures?", "Where can I check library working hours?", "Is the library open on weekends?"],
+    "answer": "Library opening and closing times are set by the institution and may change during examinations, holidays, or special academic periods. Check the official library notice, college website, or library helpdesk for current timings. Confirm weekend and holiday availability before planning a visit."
+  },
+  {
+    "id": 88,
+    "category": "Campus Facilities",
+    "question": "How can I access college Wi-Fi?",
+    "variations": ["What is the process to connect to campus Wi-Fi?", "How do students get internet access in college?", "Where can I get the Wi-Fi login details?", "Why is my college Wi-Fi not connecting?", "Who can help with campus internet access?"],
+    "answer": "To access campus Wi-Fi, check the instructions provided by the college IT department or authorised support team. Students may need to use their institutional login credentials or register their device. Follow the network usage policy and avoid sharing login details. If you cannot connect, contact IT support instead of trying unauthorised network settings."
+  },
+  {
+    "id": 89,
+    "category": "Campus Facilities",
+    "question": "How can I get a student identity card?",
+    "variations": ["Where can I collect my college ID card?", "What is the process to obtain a student ID?", "How do I apply for an identity card?", "What if I have not received my college ID?", "Who issues student identity cards?"],
+    "answer": "Student identity cards are generally issued through the admission office, student section, or designated administrative department. Follow the instructions provided during admission and submit any required photograph or details. If your card has not been issued, contact the student section with your admission information. Keep the card safe because it may be required for campus access and services."
+  },
+  {
+    "id": 90,
+    "category": "Campus Facilities",
+    "question": "What should I do if I lose my student ID card?",
+    "variations": ["How can I get a duplicate college ID?", "I lost my identity card. What should I do?", "Can the college issue another student card?", "Where can I report a missing ID card?", "How do I replace my lost college identity card?"],
+    "answer": "If you lose your student identity card, inform the student section or administrative office. Ask about the duplicate card procedure and whether a written application, photograph, identity verification, or replacement fee is required. Report the loss promptly and follow the instructions to obtain a replacement card."
+  },
+  {
+    "id": 91,
+    "category": "Campus Facilities",
+    "question": "How can I get information about college transport?",
+    "variations": ["Does the college provide bus facilities?", "Where can I check college bus routes?", "How do I apply for college transportation?", "Who manages the college bus service?", "How can I get transport timings and fees?"],
+    "answer": "For college transport information, contact the transport office or check official college notices. Ask about available routes, pickup points, timings, fees, registration, and seat availability. Transport facilities and schedules may vary, so confirm the current details directly with the authorised transport department before making arrangements."
+  },
+  {
+    "id": 92,
+    "category": "Campus Facilities",
+    "question": "How can I report a problem with laboratory equipment?",
+    "variations": ["What if lab equipment is not working?", "Where can I report a damaged laboratory device?", "Who should I tell about a lab issue?", "How do I request laboratory equipment repair?", "What should I do if a practical machine is faulty?"],
+    "answer": "If laboratory equipment is damaged or not functioning properly, inform the laboratory assistant or subject faculty immediately. Do not attempt repairs unless you are authorised and trained to do so. Explain the issue clearly and follow laboratory safety instructions. The responsible staff member can record the problem and arrange inspection or repair."
+  },
+  {
+    "id": 93,
+    "category": "Campus Facilities",
+    "question": "Where can I find information about college events and activities?",
+    "variations": ["How do I know about upcoming college events?", "Where are extracurricular activities announced?", "How can I participate in college festivals?", "Where can I see the event calendar?", "How can I join student activities?"],
+    "answer": "Information about college events and activities may be shared through official notices, the college website, student clubs, department announcements, and authorised communication channels. Check event dates, registration requirements, eligibility, and participation instructions. Contact the organising club or faculty coordinator if you need additional details."
+  },
+  {
+    "id": 94,
+    "category": "Campus Facilities",
+    "question": "How can I get help from the college computer lab?",
+    "variations": ["Who can help me in the computer laboratory?", "What are the computer lab rules?", "How do I use college computer facilities?", "Can students access computers outside practical sessions?", "Where can I report a computer lab problem?"],
+    "answer": "Students should follow the computer laboratory rules and use the facilities according to the timetable and permission provided by the department. Laboratory assistants or faculty members can help with access, software, and technical problems. Do not install unauthorised software, change system settings, or use college computers for activities that violate institutional policies."
+  },
+  {
+    "id": 95,
+    "category": "General Student Queries",
+    "question": "How can I contact the college administration?",
+    "variations": ["Where can I get administrative help?", "Who should I contact for general college issues?", "How do I reach the student office?", "Where can I ask college-related questions?", "How can I contact the administrative department?"],
+    "answer": "Students can contact the college administration through the official student section, administrative office, college email address, or published contact numbers. Explain your query clearly and provide your student details when necessary. For faster assistance, contact the department that handles your specific issue, such as accounts, examinations, admissions, or academics."
+  },
+  {
+    "id": 96,
+    "category": "General Student Queries",
+    "question": "How can I get an official bonafide certificate?",
+    "variations": ["Where can I apply for a bonafide certificate?", "How do I obtain proof that I am a student?", "What is the bonafide certificate process?", "Can I request a student bonafide letter?", "Which office issues bonafide certificates?"],
+    "answer": "To obtain a bonafide certificate, contact the student section or administrative office and ask for the official application procedure. You may need to provide your student identity details, course information, purpose of the certificate, and any required supporting documents. Ask about processing time and collection or delivery options."
+  },
+  {
+    "id": 97,
+    "category": "General Student Queries",
+    "question": "How can I update my personal details in college records?",
+    "variations": ["How do I change my phone number in college records?", "Can I update my address in the student portal?", "What if my name is incorrect in college documents?", "Where can I correct my student information?", "How can I change my registered email address?"],
+    "answer": "If your personal details have changed or are incorrect, contact the student section or authorised administrative office. Ask for the official correction procedure and provide supporting documents where required. Some details may also be editable through the student portal. Verify the updated information after the correction has been processed."
+  },
+  {
+    "id": 98,
+    "category": "General Student Queries",
+    "question": "How can I raise a complaint or grievance in college?",
+    "variations": ["Where can I report a student problem?", "How do I submit a college complaint?", "Who handles student grievances?", "Can I make a formal complaint to the college?", "What is the student grievance process?"],
+    "answer": "Students who want to raise a grievance should follow the college's official complaint or grievance procedure. Contact the relevant department, student support office, faculty mentor, or designated grievance committee. Explain the issue clearly, include relevant dates and supporting information, and keep a copy of the complaint or acknowledgement. Use the appropriate official channel for sensitive matters."
+  },
+  {
+    "id": 99,
+    "category": "General Student Queries",
+    "question": "How can I get a duplicate copy of an important college document?",
+    "variations": ["What if I lose my college documents?", "How can I request another copy of my certificate?", "Where can I get a duplicate college document?", "Can the student section issue a replacement document?", "How do I apply for a duplicate marksheet or receipt?"],
+    "answer": "If you lose an important college document, contact the office responsible for issuing that document. Ask about the duplicate document procedure, application format, identity verification, supporting evidence, and applicable charges. Some documents may require additional verification or approval from the university. Keep copies of important documents safely to reduce the risk of future loss."
+  },
+  {
+    "id": 100,
+    "category": "General Student Queries",
+    "question": "How can I get general help as a new college student?",
+    "variations": ["Who can guide me when I join college?", "Where can new students ask questions?", "How do I understand college procedures?", "Who can help me adjust to college life?", "Where can I get information about student services?"],
+    "answer": "New students can get guidance from the student section, faculty mentor, department coordinator, student support office, and orientation programme. Start by learning about the academic calendar, timetable, student portal, library, laboratories, examination rules, and important college contacts. Participate in orientation activities and ask authorised college staff whenever you are unsure about a procedure."
+  }
+]
